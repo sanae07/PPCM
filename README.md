@@ -1,0 +1,2 @@
+# PPCM
+calculer le ppcm
